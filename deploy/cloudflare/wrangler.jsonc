@@ -1,7 +1,7 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "cinereserva-api",
-  "account_id": "5dd9f1e985ed9209578b0431c2f4848e",
+  "account_id": "b080a52ee18c00011e5ed3b151545943",
   "main": "src/index.ts",
   "compatibility_date": "2025-10-08",
   "compatibility_flags": ["nodejs_compat"],
