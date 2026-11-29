@@ -94,13 +94,14 @@ DB_DATABASE=cinema_e2e JWT_SECRET=dev pnpm test:e2e
 
 ## Production (Cloudflare Containers)
 
-- API: https://cinereserva-api.valance.workers.dev/api
-- Swagger: https://cinereserva-api.valance.workers.dev/api
-- Health: https://cinereserva-api.valance.workers.dev/api/health
+- API: https://cinereserva-api.santiagoespinosagiraldo1.workers.dev/api
+- Swagger: https://cinereserva-api.santiagoespinosagiraldo1.workers.dev/api
+- Health: https://cinereserva-api.santiagoespinosagiraldo1.workers.dev/api/health
+- Frontend: https://cinereserva-web.santiagoespinosagiraldo1.workers.dev ([ticketingSystemFrontend](https://github.com/espinosacodes/ticketingSystemFrontend))
 
 The same `Dockerfile` runs as a Cloudflare Container behind a Worker (`deploy/cloudflare`). A single named Durable Object instance serves every request, so the seat hold cron runs once. Postgres lives on Neon because containers have no persistent disk. The container sleeps after 15 minutes without traffic, so the first request after that takes a few seconds.
 
-Deploy (needs Docker running and `wrangler login` on the Valance account):
+Deploy (needs Docker running and `wrangler login` on the account set in `deploy/cloudflare/wrangler.jsonc`):
 
 ```bash
 cd deploy/cloudflare
@@ -128,7 +129,7 @@ Import `postman/CineReserva.postman_collection.json` and one environment:
 | Environment | File | Base URL |
 |-------------|------|----------|
 | Local | `postman/local.postman_environment.json` | http://localhost:3000/api |
-| Prod | `postman/prod.postman_environment.json` | https://cinereserva-api.valance.workers.dev/api |
+| Prod | `postman/prod.postman_environment.json` | https://cinereserva-api.santiagoespinosagiraldo1.workers.dev/api |
 
 The prod environment ships with empty `adminPassword` and `counterPassword`; fill them in Postman. Keep a filled copy as `postman/*.local.postman_environment.json`, which git ignores. Run the folders in order or use the Collection Runner: test scripts store tokens and ids in collection variables, and the 2FA folder computes TOTP codes on its own. The collection has 95 requests and 182 assertions, and every request description lists the source files that implement it.
 

@@ -2,7 +2,8 @@
 
 Study notes for the demo. For each topic: what it does, how it works, and the exact files and functions to open if someone asks.
 
-- Prod API and Swagger: https://cinereserva-api.valance.workers.dev/api
+- Prod API and Swagger: https://cinereserva-api.santiagoespinosagiraldo1.workers.dev/api
+- Prod frontend: https://cinereserva-web.santiagoespinosagiraldo1.workers.dev
 - Postman: `postman/CineReserva.postman_collection.json` + `postman/prod.local.postman_environment.json` (your filled copy) or `postman/local.postman_environment.json`
 - Every Postman request has a description with the files that implement it. Open the request and read the **Documentation** panel on the right.
 
