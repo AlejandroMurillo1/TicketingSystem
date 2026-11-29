@@ -4,6 +4,16 @@ A NestJS-based application that manages concurrent ticketing within theaters: mo
 
 Stack: NestJS 11, TypeScript, TypeORM, PostgreSQL, Passport (local + JWT + TOTP 2FA), Swagger, Jest, Docker.
 
+## Live deployment
+
+| What | URL |
+|---|---|
+| API (Cloudflare Containers) | https://cinereserva-api.santiagoespinosagiraldo1.workers.dev/api |
+| Swagger | https://cinereserva-api.santiagoespinosagiraldo1.workers.dev/api |
+| Health | https://cinereserva-api.santiagoespinosagiraldo1.workers.dev/api/health |
+| Frontend (Cloudflare Workers) | https://cinereserva-web.santiagoespinosagiraldo1.workers.dev |
+| Frontend repo | https://github.com/espinosacodes/ticketingSystemFrontend |
+
 Presenting or reviewing the project? Start with [docs/PRESENTATION_GUIDE.md](docs/PRESENTATION_GUIDE.md): demo script, how 2FA works, and where every feature lives in the code.
 
 ## Quick start with Docker
